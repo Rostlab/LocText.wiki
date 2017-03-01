@@ -7,4 +7,5 @@ Welcome to the LocText wiki!
 * [Wu Zheng and Catherine Blake, 2015 - Using distant supervised learning to identify protein subcellular localizations from full-text scientific articles](http://www.sciencedirect.com/science/article/pii/S1532046415001537)
 * [EPILOC paper](https://www.ncbi.nlm.nih.gov/pubmed/22962467)
 * [LocTree 2 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3436817/)
+* [LocTree 3 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086075/)
 * [Shrikant's Master's Thesis, 2015](https://github.com/juanmirocks/LocText-old-ShrikantThesis/files/474428/MasterThesis.pdf)
