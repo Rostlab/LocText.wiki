@@ -10,4 +10,5 @@ Welcome to the LocText wiki!
 * [LocTree 3 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086075/)
 * [~ Textpresso](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-10-228)
 * [Biomedical Text Mining and Its Applications](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000597)
+* [WALLED|Detection of Protein Subcellular Localization Based on a Full Syntactic Parser and Semantic Information](http://ieeexplore.ieee.org/document/4666419/?part=1)
 * [Shrikant's Master's Thesis, 2015](https://github.com/juanmirocks/LocText-old-ShrikantThesis/files/474428/MasterThesis.pdf)
