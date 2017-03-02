@@ -9,7 +9,7 @@ Welcome to the LocText wiki!
 * [EPILOC paper](https://www.ncbi.nlm.nih.gov/pubmed/22962467)
 * [LocTree 2 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3436817/)
 * [LocTree 3 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086075/)
-* [~ Textpresso](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-10-228)
+* [VAn Auken et al, 2009 - Semi-automated curation of protein subcellular localization: a text mining-based approach to Gene Ontology (GO) Cellular Component curation ~~ Textpresso](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-10-228)
 * [Biomedical Text Mining and Its Applications](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000597)
 * [WALLED|Detection of Protein Subcellular Localization Based on a Full Syntactic Parser and Semantic Information](http://ieeexplore.ieee.org/document/4666419/?part=1)
 * [2008 - Improving subcellular localization prediction using text classification and the gene ontology](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/bioinformatics/24/21/10.1093/bioinformatics/btn463/2/btn463.pdf?Expires=1488731113&Signature=fdOMkliWfFGWcvMHxSUR7I8K9r~Hz~eyUwa~AIK8g7iUT-gJMYbSJecQUtRk0~3xr6uSx9O6xFqOR8sMX~Mtt~NL2fhy3yFZ-YT8bkIjSiWMpfrdpPZ8sS-9MMG8E9t6~iDaTLsvk0nrz~7zA1thy2~UuGWjUomW7Qih-OIj~nnQtM2fN67HSGaPY-2kvigBR-Q5gdRbQcWfmhUuVY0glj-l~tzeoDeh43qRHjJ6FgYr32wMiKxPEL3-xCi2N3Xhy0yPsoEJ36Lpm6flQkbKOYLhY8NzamTXNXRc1lV9xpN4cU-W8uRkOwWbC6cdERe-nw0y3kt-bdmUnmIxt9-NBw__&Key-Pair-Id=APKAIUCZBIA4LVPAVW3Q)
