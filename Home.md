@@ -17,3 +17,9 @@ Welcome to the LocText wiki!
 * [BioNLP '09 Shared Task](http://www.nactem.ac.uk/tsujii/GENIA/SharedTask/index.shtml#results)
 * [List Protein subcellular localization prediction tools in Wikipedia](https://en.wikipedia.org/wiki/List_of_Protein_subcellular_localization_prediction_tools#cite_note-pmid14990451-21)
 * [Liu et al, 2007 - Exploiting Rich Syntactic Information for Relation Extraction from Biomedical Articles](https://pdfs.semanticscholar.org/3568/0cbb2e4b8997efc9480dad1b077a7d9d261a.pdf)
+
+## Reading Material (State of The Art)
+
+* http://www.aclweb.org/anthology/W15-1506
+* http://www.aclweb.org/anthology/D15-1205
+* https://academic.oup.com/database/article/doi/10.1093/database/baw032/2630271/Assessing-the-state-of-the-art-in-biomedical
